@@ -2,7 +2,7 @@ Táto stránka popisuje dohodnutý spôsob práce, aby sme sa navzájom neblokov
 
 ---
 
-## 1) Najprv návrh, potom kód
+# 1) Najprv návrh, potom kód
 Pred tým, než sa začne písať kód:
 - pošli screenshot + (ideálne) selektor / miesto z DevTools
 - dohodneme sa na prístupe (A/B/C), aby sme nerobili pokus-omyl
