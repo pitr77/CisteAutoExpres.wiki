@@ -1,3 +1,4 @@
+<pre>
 ================================================================
 GIT WORKFLOW: TRVALÁ VETVA (peto_branch)
 ================================================================
@@ -118,7 +119,7 @@ Keď si všetko pozrel, vráť sa späť do svojej pracovnej vetvy.
 
 PRÍKAZ:
 $ git checkout peto_branch
-
 (Súbory v editore sa vrátia späť do tvojho pôvodného stavu.)
 
 ================================================================
+</pre>
