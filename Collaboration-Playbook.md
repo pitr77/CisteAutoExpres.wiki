@@ -1,5 +1,3 @@
-# Collaboration Playbook (2+ ľudí paralelne)
-
 Táto stránka popisuje dohodnutý spôsob práce, aby sme sa navzájom neblokovali a nezavadzali si zmenami.
 
 ---
